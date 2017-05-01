@@ -9,8 +9,9 @@ For instance, the debug command ...:
 ```
 - o 378 01
 ```
-... set signal D0 to logical one.
-This can be checked with a multimeter.
+... set signal D0 to logical one (provided that you are using LPT1 at address 0x378).
+
+D0 activation can be checked with a multimeter.
 
 Repeat for D1, D2 ... D7 (01, 02, 04, 08, 10, 20, 40, 80) and verify that the relevant signal goes high:
 

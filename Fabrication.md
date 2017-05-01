@@ -1,3 +1,3 @@
-![components](https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/GalProgrammerZoom.jpg)
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/GalProgrammerZoom.jpg" width="600">
 
-![wiring](https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/GalProgrammerWiring.jpg)
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/GalProgrammerWiring.jpg" width="600">

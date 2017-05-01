@@ -1,6 +1,6 @@
 # The minimalist GAL-programmer
 
-The fabrication of is circuit was motivated by the need to repair an old electronic module on which a GAL22V10 burned and the difficulty to put the hand on a programmer.
+The fabrication of this circuit was motivated by the need to repair an old electronic module on which a GAL22V10 burned and the difficulty to put the hand on a programmer.
 
 This is just a personal interpretation of [this project](http://www.armory.com/~rstevew/Public/Pgmrs/GAL/program.htm)
 

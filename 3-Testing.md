@@ -25,6 +25,6 @@ Repeat for D1, D2 ... D7 (01, 02, 04, 08, 10, 20, 40, 80) and verify that the re
 | D6  | RA5        |
 | D7  | SCLK       |
 
-The two last signals (SDOUT & STB) requires an oscilloscope to be observed. At least their correct wiring can be checked again with an ohm-meter.
+The last two signals (SDOUT & STB) requires an oscilloscope to be observed. At least their correct wiring can be checked again with an ohm-meter.
 
 Now its time to program your first GAL.

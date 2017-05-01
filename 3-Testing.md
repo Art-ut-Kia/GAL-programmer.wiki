@@ -3,7 +3,7 @@ Before installing any GAL on the DIL socket, connect the two power supplies (5V 
 - +12V between pin #2 and pin #12
 
 Then connect the SUB-D25 to the PC printer port and launch "debug" DOS command.
-This utility permits to activate each of the eight data pins of LPT pot one after each other.
+This utility permits to activate each of the eight data pins of LPT port one after each other.
 For instance, the debug command ...:
 
 ```

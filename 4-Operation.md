@@ -29,18 +29,18 @@ When all this is ok, you can programm a GAL22V10 according to the following proc
 
 -> Load the JEDEC file, the GAL type is automatically selected
 - Connect the SUB-D25 to the selected LPT port of the PC
-- on GALBlast:
+- On GALBlast:
 
 -> Activate the command 'Write GAL'
 
--> the GAL PES is read and the required programming voltage is displayed.
+-> The GAL PES is read and the required programming voltage is displayed.
 - Set the variable supply to the programming voltage required above.
   Be careful not to overvoltage.
   If in doubt, disconnect the SUB-D25 during setup.
 - On GALBlast:
 
--> continue the procedure by clicking the 'Write GAL' button.
+-> Continue with the procedure by clicking the 'Write GAL' button.
 - When the procedure is complete: disconnect the SUB-D25 plug from the printer port on the PC
 - Switch off the variable power supply (programming voltage)
 - Switch off the fixed supply (the one supplying the 5V VCC voltage)
-- remove the GAL from the 24-pin DIL socket
+- Remove the GAL from the 24-pin DIL socket

@@ -1,6 +1,6 @@
 The schematic is the following:
 
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/GAL%20porgrammer.png" width="600">
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/GAL-programmer/master/WIKI%20illustrations/Gal_programmer.png" width="600">
 
 It appears that it is only made of a 24-pin DIL socket, a SUB-D25 connector and wires. Actually there are also 20 resistors of 4k7 that are depicted in the schematic by a colored dot in the relevant pin of the DIL socket.
 

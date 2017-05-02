@@ -17,7 +17,7 @@ LPT2=0
 LPT3=0
 ```
 
-When all this is ok, you can programm a GAL22V20 according to the following procedure (follow carefully the order of steps):
+When all this is ok, you can programm a GAL22V10 according to the following procedure (follow carefully the order of steps):
 - The SUB-D25 of the programmer must be initially disconnected from the PC and the power supplies must be OFF
 - Insert the GAL into the 24-pin DIL socket of the programmer
 - Connect GND / VCC to a first fixed power supply supplying +5V
